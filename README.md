@@ -8,8 +8,7 @@ This project is built from scratch using only core web technologies (**HTML, CSS
 
 ## 🚀 Live Demo
 
-*   **Live GitHub Pages URL:** [https://anixxgupta.github.io/TaskTrail/](https://anixxgupta.github.io/TaskTrail/)
-*   **Vercel Deployment:** [Deploy TaskTrail on Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FANIxxGUPTA%2FTaskTrail) (Deploy in seconds with one click)
+*   **Live Hosted Website URL:** [https://anixxgupta.github.io/TaskTrail/](https://anixxgupta.github.io/TaskTrail/)
 
 ---
 
@@ -70,11 +69,14 @@ git push
 
 ---
 
-## 🌐 Deploying to GitHub Pages
+## 🌐 Deploying Online (Free Hosting)
 
-To turn on GitHub Pages hosting:
+Publish your TaskTrail portfolio site to the world using **GitHub Pages**! Since this is a static site (HTML, CSS, and JS), it can be hosted directly through GitHub:
+
 1. Open your repository on **github.com**.
-2. Go to **Settings** > **Pages**.
-3. Under **Branch**, select **main** and set folder to **/(root)**.
-4. Click **Save**.
-5. Your project will be live at `https://anixxgupta.github.io/TaskTrail/` within a couple of minutes!
+2. Click on **Settings** (gear icon in the top navigation bar).
+3. Scroll down on the left sidebar and click on **Pages**.
+4. Under the **Build and deployment** section, look for the **Branch** dropdown.
+5. Change it from **None** to **main**, and ensure the directory next to it is set to **/(root)**.
+6. Click **Save**.
+7. Wait 1-2 minutes. Refresh the settings page, and you will see a banner at the top of the section showing your live URL: `https://anixxgupta.github.io/TaskTrail/`.
