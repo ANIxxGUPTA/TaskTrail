@@ -8,7 +8,8 @@ This project is built from scratch using only core web technologies (**HTML, CSS
 
 ## 🚀 Live Demo
 
-*   **Vercel Deployment Link:** [https://task-trail-demo.vercel.app](https://vercel.com) *(Configure your custom Vercel deployment link here after uploading)*
+*   **Live GitHub Pages URL:** [https://anixxgupta.github.io/TaskTrail/](https://anixxgupta.github.io/TaskTrail/)
+*   **Vercel Deployment:** [Deploy TaskTrail on Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FANIxxGUPTA%2FTaskTrail) (Deploy in seconds with one click)
 
 ---
 
@@ -107,13 +108,13 @@ git commit -m "First commit: Initialize TaskTrail dashboard, styles, and logic"
 5. Click **Create repository**.
 
 ### Step 5: Link Local Repository to GitHub & Push
-Copy the remote repository URL shown on GitHub and run the following commands in your terminal (replacing `YOUR_USERNAME` with your real GitHub account name):
+Copy the remote repository URL shown on GitHub and run the following commands in your terminal (using your GitHub account name, `ANIxxGUPTA`):
 ```bash
 # Rename the default branch to 'main'
 git branch -M main
 
 # Add the link connecting your computer to GitHub
-git remote add origin https://github.com/YOUR_USERNAME/TaskTrail.git
+git remote add origin https://github.com/ANIxxGUPTA/TaskTrail.git
 
 # Push your code up to GitHub
 git push -u origin main
@@ -142,4 +143,4 @@ Since there is no build step, you can also host this site directly through GitHu
 4. Under the **Build and deployment** section, look for the **Branch** dropdown.
 5. Change it from **None** to **main**, and ensure the directory next to it is set to **/(root)**.
 6. Click **Save**.
-7. Wait 1-2 minutes. Refresh the settings page, and you will see a banner at the top of the section showing your live URL: `https://YOUR_USERNAME.github.io/TaskTrail/`.
+7. Wait 1-2 minutes. Refresh the settings page, and you will see a banner at the top of the section showing your live URL: `https://anixxgupta.github.io/TaskTrail/`.
