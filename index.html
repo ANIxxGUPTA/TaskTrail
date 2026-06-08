@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TaskTrail - Level up your daily goals, complete missions, earn XP, and track progress using an RPG-style gamified task manager.">
+  <title>TaskTrail | Gamified Mission Dashboard</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    
+    <!-- HEADER AND HERO LANDING SECTION -->
+    <header>
+      <div class="logo-area">
+        <span>🧭</span>
+        <h1>TaskTrail</h1>
+      </div>
+      <h2 class="hero-title">Turn Goals into Missions</h2>
+      <p class="hero-description">
+        Stop managing boring to-do lists. Frame your daily tasks as hero quests, track your categories, gain XP, and level up your productivity life!
+      </p>
+      
+      <!-- Dynamic Motivational/RPG Quote Card -->
+      <div class="quote-card">
+        <span>⚔️</span>
+        <span id="quote-text">Preparing your quests...</span>
+      </div>
+    </header>
+
+    <!-- DASHBOARD WORKSPACE GRID -->
+    <main class="dashboard-grid">
+      
+      <!-- LEFT COLUMN: CHARACTER STATS & FORM -->
+      <section class="left-column">
+        
+        <!-- Gamer Card (XP and Level) -->
+        <div class="card level-card" id="level-card">
+          <div class="level-header">
+            <div>
+              <div class="level-title">Level <span id="level-value">1</span></div>
+              <div class="level-rank" id="level-rank">Novice Adventurer 🪵</div>
+            </div>
+            <div class="level-badge">QUEST LOG</div>
+          </div>
+          
+          <div class="xp-progress-container">
+            <div class="xp-progress-bar" id="xp-progress-bar"></div>
+          </div>
+          
+          <div class="xp-stats">
+            <span>Progress to Level Up</span>
+            <span><span id="xp-current">0</span> / <span id="xp-required">100</span> XP</span>
+          </div>
+        </div>
+
+        <!-- Quick Stats Indicators -->
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value" id="stat-total">0</div>
+            <div class="stat-label">Total</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value completed" id="stat-completed">0</div>
+            <div class="stat-label">Done</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value pending" id="stat-pending">0</div>
+            <div class="stat-label">Active</div>
+          </div>
+        </div>
+
+        <!-- Mission Input Creator -->
+        <div class="card">
+          <h3 class="section-title" id="form-title">🏆 Launch a New Mission</h3>
+          
+          <form id="mission-form">
+            <div class="form-group">
+              <label for="mission-input">Mission Objective</label>
+              <input 
+                type="text" 
+                id="mission-input" 
+                class="input-control" 
+                placeholder="e.g. Learn HTML basics, Practice squats..." 
+                required 
+                autocomplete="off"
+                maxlength="80"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="category-select">Guild / Category</label>
+              <select id="category-select" class="input-control">
+                <option value="Study">📚 Study</option>
+                <option value="Work">💼 Work</option>
+                <option value="Personal" selected>👤 Personal</option>
+                <option value="Fitness">⚡ Fitness</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="difficulty-select">Quest Difficulty</label>
+              <select id="difficulty-select" class="input-control">
+                <option value="Bronze">🥉 Bronze (10 XP)</option>
+                <option value="Silver" selected>🥈 Silver (20 XP)</option>
+                <option value="Gold">🥇 Gold (30 XP)</option>
+              </select>
+            </div>
+
+            <div class="button-row">
+              <button type="submit" class="btn btn-primary" id="submit-btn">Launch Mission 🚀</button>
+              <button type="button" class="btn btn-cancel" id="cancel-edit-btn" style="display: none;">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+      </section>
+
+      <!-- RIGHT COLUMN: ACTIVE MISSIONS & FILTERS -->
+      <section class="right-column">
+        
+        <!-- Filter Controls -->
+        <div class="filter-panel">
+          <!-- Category Row Filters -->
+          <div class="filter-group">
+            <span class="filter-label">Guild:</span>
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Study">📚 Study</button>
+            <button class="filter-btn" data-category="Work">💼 Work</button>
+            <button class="filter-btn" data-category="Personal">👤 Personal</button>
+            <button class="filter-btn" data-category="Fitness">⚡ Fitness</button>
+          </div>
+
+          <!-- Status Row Filters -->
+          <div class="filter-group">
+            <span class="filter-label">Status:</span>
+            <button class="filter-btn active" data-status="All">All</button>
+            <button class="filter-btn" data-status="Pending">Active</button>
+            <button class="filter-btn" data-status="Completed">Completed</button>
+          </div>
+        </div>
+
+        <!-- Scrollable Active Missions Container -->
+        <div class="missions-list" id="missions-container">
+          <!-- Mission items and empty state will be injected here by Javascript -->
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- FOOTER CREDIT -->
+    <footer>
+      <p>TaskTrail &copy; 2026. Keep leveling up in real life!</p>
+      <p>Built as a portfolio showcase using HTML, CSS, and Vanilla JavaScript.</p>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript Program Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
